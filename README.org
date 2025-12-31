@@ -1,0 +1,13 @@
+#+TITLE: Kernel Prebuilts for Redmi Note 7/7s (lavender) (4.19)
+
+* Table of contents
+:PROPERTIES:
+:TOC:
+:END:
+:CONTENTS:
+- [[#about][About]]
+:END:
+
+* About
+
+This is a repository that holds the kernel prebuilts for the Redmi Note 7/7s (lavender).
